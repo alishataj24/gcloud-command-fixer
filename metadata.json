@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GCloud Command Fixer",
+  "description": "An intelligent tool that analyzes your gcloud commands, identifies errors, provides clear explanations, and gives you the corrected command to run. Powered by the Gemini API.",
+  "requestFramePermissions": []
+}
